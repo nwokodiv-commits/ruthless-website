@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080912">
+<title>ACCŪSED 07 | Name Generator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
+</head>
+<body>
+<div class="ambient a1"></div><div class="ambient a2"></div><div class="grid"></div><div class="scanlines"></div>
+<section class="loader" id="loader" aria-label="Loading ACCŪSED 07">
+ <div class="loader-inner"><div class="orbit orbit1"></div><div class="orbit orbit2"></div>
+  <div class="loader-mark">ᴀ<span>ㅤ</span>07</div><div class="loader-caption">INITIALIZING IDENTITY SYSTEM</div>
+  <div class="track"><i></i></div><div class="load-status"><span>CONNECTING</span><span id="loadPercent">00%</span></div>
+ </div><small class="corner tl">A / 07</small><small class="corner br">SYSTEM ONLINE SOON</small>
+</section>
+<main class="shell" id="app" aria-hidden="true">
+<header class="topbar"><a class="brand" href="#"><span class="brand-icon">A</span><span>ACCŪSED <b>07</b></span></a><div class="online"><i></i> IDENTITY SYSTEM <em>/</em> ONLINE</div></header>
+<section class="hero">
+ <div class="eyebrow"><i></i> PLAYER IDENTITY PROTOCOL <i></i></div>
+ <h1>CLAIM YOUR<br><span>IDENTITY.</span></h1>
+ <p class="intro">Turn your name into your signature.<br>One tag. One identity. <b>ACCŪSED 07.</b></p>
+ <section class="panel" aria-labelledby="panelTitle">
+  <div class="panel-head"><span>01 <b>/</b> GENERATOR</span><label><i></i> READY</label></div>
+  <h2 id="panelTitle">GENERATE YOUR TAG</h2><p class="desc">Enter your player name to create your ACCŪSED 07 identity.</p>
+  <label class="field-label" for="playerName">PLAYER NAME</label>
+  <div class="input-wrap"><span>&gt;</span><input id="playerName" maxlength="20" placeholder="e.g. nyxen" autocomplete="off" spellcheck="false"><button id="clearBtn" aria-label="Clear name" title="Clear">×</button></div>
+  <div class="meta"><span>UP TO 20 CHARACTERS</span><span id="charCount">0 / 20</span></div>
+  <button class="generate" id="generateBtn"><span>GENERATE IDENTITY</span><b>↗</b></button>
+  <div class="result" id="resultArea" aria-live="polite">
+   <div class="result-head"><span>YOUR GENERATED TAG</span><label id="resultState">AWAITING INPUT</label></div>
+   <div class="result-box"><output id="resultText">ㅤㅤㅤᴀᴄᴄᴜꜱᴇᴅㅤ 07</output><button id="copyBtn" aria-label="Copy generated tag" title="Copy tag"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg></button></div>
+   <div class="result-foot"><i></i><span id="resultMessage">YOUR TAG WILL APPEAR HERE</span></div>
+  </div>
+  <div class="example"><span>EXAMPLE</span><code>nyxen <b>→</b> ɴʏxᴇɴ</code></div>
+ </section>
+ <div class="hero-foot"><span>DESIGNED FOR THE FEARLESS</span><span class="dots">• • •</span><span>ACCŪSED <b>07</b></span></div>
+</section>
+<footer><span>ACCŪSED 07</span><span>YOUR NAME. YOUR MARK.</span><span>ID SYSTEM <b>V1.0</b></span></footer>
+</main>
+</body></html>
